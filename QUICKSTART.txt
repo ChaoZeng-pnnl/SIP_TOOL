@@ -1,0 +1,20 @@
+SIPNNL for Windows
+
+Open SIPNNL.exe. Keep _internal next to it. Python and SIPy Studio are not required.
+
+Use the tabs in order:
+1. Import Data: open PSIP or custom CSV files; choose channel and loop.
+2. Geometric Factor: enter calibrated k in cm, or fit calibration pairs.
+3. Spectra: inspect raw points, mean curves, conductivity, resistivity or Nyquist.
+4. Single Frequency: choose a frequency, time axis, and trend.
+5. Cole-Cole Fit: choose an original conductivity model or a remote multi-element model. The curves tab shows composite, individual contributions and residuals. The parameters tab shows results and candidate orders.
+6. Debye Decomposition: adjust bins, regularization and imaginary weight.
+7. Halverson-Wait: fit the conductivity model.
+8. KK Quality: compare raw data with the KK reconstruction and residuals. Green is a suggested usable band; red flags require review even inside it.
+9. Series Analysis: run batch quality checks, features and fits.
+
+Plot toolbars support zoom, pan, reset, and saving images. Export buttons save CSVs and, for models, parameter JSON. Fitting runs in the background.
+
+Custom CSV needs Frequency[Hz], Phase_Shift[rad], and Impedance[Ohms] or Magnitude[ratio]. Optional columns: Loop, TimeStamp[Sec], Chan, RealCond[S/m], ImgCond[S/m]. Supply acquired_at/DateTime or a YYYYMMDD filename. Magnitude-only custom input requires the current resistor override.
+
+The example data do not establish a calibrated cell constant. Leave k unknown for impedance-only work. See README.md for feature coverage and numerical validation limits.
