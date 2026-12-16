@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+build_dir/
+dist/
+dist_dir/
+dist_studio/
+.uv-cache/
