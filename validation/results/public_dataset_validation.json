@@ -1,0 +1,233 @@
+{
+  "dataset": "Saneiyan et al. 2024, Zenodo 10.5281/zenodo.10969304",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "disclaimer": "KK is screening, not proof of physical validity. RQ fits are exploratory and may be non-unique.",
+  "files": [
+    {
+      "file": "BotMicOnlyExp_BG.csv",
+      "sha256": "c15ab015c96a3af927d220d4ce4070b6fdf5316cb82e2e31d03c1bf27f139c68",
+      "bytes": 118989,
+      "spectrum_count": 2,
+      "frequency_points": 61,
+      "frequency_min_hz": 0.01,
+      "frequency_max_hz": 10000.0,
+      "elapsed_start_s": 8.0,
+      "elapsed_end_s": 7214.0,
+      "kk_pass_count": "2",
+      "kk_fail_count": 0,
+      "kk_outlier_point_count": 0,
+      "kk_runtime_s_all_spectra": 0.0388076999806799,
+      "representative_first_spectrum_features": {
+        "phase_peak_mrad": 0.8029999999999999,
+        "phase_peak_hz": 79.432823,
+        "phase_at_1hz_mrad": 0.22100000000000003,
+        "conductivity": null
+      },
+      "representative_rq_fit": {
+        "ok": true,
+        "order": 1,
+        "bic": 707.0205993036859,
+        "physical": true,
+        "at_bound": true,
+        "r_inf_ohm": 2681.468832613292,
+        "elements": [
+          {
+            "r_ohm": 4.2611436377623875,
+            "tau_s": 0.0002073748538209103,
+            "c": 0.9999999986333542,
+            "r_std_ohm": 7.649272679139852,
+            "tau_std_s": 0.0006648833238747408,
+            "c_std": 1.9732239149356814,
+            "tau_resolved": false
+          }
+        ]
+      },
+      "representative_fit_runtime_s": 11.946339300018735
+    },
+    {
+      "file": "BotMicOnlyExp_Mics.csv",
+      "sha256": "a30e496bdafee27c713ab11c1f4457de96a59b23b842077eddb9b2a177b753fc",
+      "bytes": 1333587,
+      "spectrum_count": 23,
+      "frequency_points": 61,
+      "frequency_min_hz": 0.01,
+      "frequency_max_hz": 10000.0,
+      "elapsed_start_s": 8.0,
+      "elapsed_end_s": 82982.0,
+      "kk_pass_count": "5",
+      "kk_fail_count": 18,
+      "kk_outlier_point_count": 51,
+      "kk_runtime_s_all_spectra": 0.1567393000004813,
+      "representative_first_spectrum_features": {
+        "phase_peak_mrad": 1.189,
+        "phase_peak_hz": 125.89254,
+        "phase_at_1hz_mrad": 0.212,
+        "conductivity": null
+      },
+      "representative_rq_fit": {
+        "ok": true,
+        "order": 1,
+        "bic": 745.3925913410693,
+        "physical": true,
+        "at_bound": true,
+        "r_inf_ohm": 2334.9876827899943,
+        "elements": [
+          {
+            "r_ohm": 11.39698817992417,
+            "tau_s": 0.0002289795109462846,
+            "c": 0.999999998921634,
+            "r_std_ohm": 8.73004078009577,
+            "tau_std_s": 0.00031872327493938124,
+            "c_std": 0.8558293470767264,
+            "tau_resolved": false
+          }
+        ]
+      },
+      "representative_fit_runtime_s": 7.12648989999434
+    },
+    {
+      "file": "Microbes_and_Food.csv",
+      "sha256": "292ff81dc306b9c2bb22a41278156d58f0a341978e6a5d5305a8d8c54ff8133d",
+      "bytes": 1274963,
+      "spectrum_count": 22,
+      "frequency_points": 61,
+      "frequency_min_hz": 0.01,
+      "frequency_max_hz": 10000.0,
+      "elapsed_start_s": 8.0,
+      "elapsed_end_s": 79370.0,
+      "kk_pass_count": "8",
+      "kk_fail_count": 14,
+      "kk_outlier_point_count": 52,
+      "kk_runtime_s_all_spectra": 0.15157780001754873,
+      "representative_first_spectrum_features": {
+        "phase_peak_mrad": 79.805,
+        "phase_peak_hz": 10000.0,
+        "phase_at_1hz_mrad": 0.427,
+        "conductivity": null
+      },
+      "representative_rq_fit": {
+        "ok": true,
+        "order": 2,
+        "bic": 623.6700173722171,
+        "physical": true,
+        "at_bound": true,
+        "r_inf_ohm": 8.090268739774682e-08,
+        "elements": [
+          {
+            "r_ohm": 9496.007839691425,
+            "tau_s": 1.2977370406367784e-06,
+            "c": 0.9999999999999999,
+            "r_std_ohm": 11216.032263104056,
+            "tau_std_s": 1.8948396808186031e-06,
+            "c_std": 0.135140675108928,
+            "tau_resolved": false
+          },
+          {
+            "r_ohm": 102.8060413402087,
+            "tau_s": 7.608018315099279e-05,
+            "c": 0.9999999999981344,
+            "r_std_ohm": 114.31027008415447,
+            "tau_std_s": 4.08961476687096e-05,
+            "c_std": 0.1946427557510563,
+            "tau_resolved": false
+          }
+        ]
+      },
+      "representative_fit_runtime_s": 5.820777600019937
+    },
+    {
+      "file": "TopFoodOnlyExp_BG.csv",
+      "sha256": "43200f84b6e7641fed3520c8d8f95c66a95dad5dc3a8b277a8142c79c0aaffd9",
+      "bytes": 118207,
+      "spectrum_count": 2,
+      "frequency_points": 61,
+      "frequency_min_hz": 0.01,
+      "frequency_max_hz": 10000.0,
+      "elapsed_start_s": 8.0,
+      "elapsed_end_s": 7214.0,
+      "kk_pass_count": "2",
+      "kk_fail_count": 0,
+      "kk_outlier_point_count": 0,
+      "kk_runtime_s_all_spectra": 0.012371699995128438,
+      "representative_first_spectrum_features": {
+        "phase_peak_mrad": 3.3060000000000005,
+        "phase_peak_hz": 3162.277654,
+        "phase_at_1hz_mrad": 0.156,
+        "conductivity": null
+      },
+      "representative_rq_fit": {
+        "ok": true,
+        "order": 2,
+        "bic": 624.6196984312695,
+        "physical": true,
+        "at_bound": false,
+        "r_inf_ohm": 2515.9483118998724,
+        "elements": [
+          {
+            "r_ohm": 91.2994185563163,
+            "tau_s": 0.00026303426872695685,
+            "c": 0.29725154359456596,
+            "r_std_ohm": 60.722180903144334,
+            "tau_std_s": 0.0005940352558793216,
+            "c_std": 0.20494033188729266,
+            "tau_resolved": false
+          },
+          {
+            "r_ohm": 54.02192453258094,
+            "tau_s": 2.595783684501607,
+            "c": 0.9480327534875049,
+            "r_std_ohm": 17.488440585802003,
+            "tau_std_s": 0.6000026732513013,
+            "c_std": 0.1841640488835533,
+            "tau_resolved": true
+          }
+        ]
+      },
+      "representative_fit_runtime_s": 8.748075600015
+    },
+    {
+      "file": "TopFoodOnlyExp_Food.csv",
+      "sha256": "f8b7b395db3b876303eda789e6ec311b375b61d8389d7280f178227e793f10aa",
+      "bytes": 1205087,
+      "spectrum_count": 21,
+      "frequency_points": 61,
+      "frequency_min_hz": 0.01,
+      "frequency_max_hz": 10000.0,
+      "elapsed_start_s": 8.0,
+      "elapsed_end_s": 75766.0,
+      "kk_pass_count": "17",
+      "kk_fail_count": 4,
+      "kk_outlier_point_count": 8,
+      "kk_runtime_s_all_spectra": 0.15601959999185055,
+      "representative_first_spectrum_features": {
+        "phase_peak_mrad": 5.298000000000001,
+        "phase_peak_hz": 5011.872331,
+        "phase_at_1hz_mrad": 0.158,
+        "conductivity": null
+      },
+      "representative_rq_fit": {
+        "ok": true,
+        "order": 1,
+        "bic": 188.05525586581498,
+        "physical": true,
+        "at_bound": false,
+        "r_inf_ohm": 2644.225922958416,
+        "elements": [
+          {
+            "r_ohm": 32.52843743104671,
+            "tau_s": 3.6606413148279356e-05,
+            "c": 0.921211004418061,
+            "r_std_ohm": 2.4403131936439726,
+            "tau_std_s": 4.121859801800186e-06,
+            "c_std": 0.047450421901063154,
+            "tau_resolved": true
+          }
+        ]
+      },
+      "representative_fit_runtime_s": 3.567601500020828
+    }
+  ]
+}
